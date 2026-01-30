@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidad - Inventario Pro</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+        }
+        
+        h1 {
+            color: #6366F1;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            border-bottom: 3px solid #6366F1;
+            padding-bottom: 15px;
+        }
+        
+        .last-updated {
+            color: #666;
+            font-style: italic;
+            margin-bottom: 30px;
+            font-size: 0.95em;
+        }
+        
+        h2 {
+            color: #4338ca;
+            margin-top: 35px;
+            margin-bottom: 15px;
+            font-size: 1.8em;
+        }
+        
+        h3 {
+            color: #5b21b6;
+            margin-top: 25px;
+            margin-bottom: 12px;
+            font-size: 1.3em;
+        }
+        
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+        
+        ul {
+            margin-left: 25px;
+            margin-bottom: 15px;
+        }
+        
+        li {
+            margin-bottom: 8px;
+        }
+        
+        .highlight {
+            background-color: #fef3c7;
+            padding: 15px;
+            border-left: 4px solid #f59e0b;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #e5e7eb;
+        }
+        
+        th {
+            background-color: #6366F1;
+            color: white;
+            font-weight: 600;
+        }
+        
+        tr:hover {
+            background-color: #f9fafb;
+        }
+        
+        .contact-box {
+            background-color: #ede9fe;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 25px 0;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 2px solid #e5e7eb;
+            color: #6b7280;
+            font-size: 0.9em;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+            }
+            
+            h1 {
+                font-size: 2em;
+            }
+            
+            h2 {
+                font-size: 1.5em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Política de Privacidad - Inventario Pro</h1>
+        <p class="last-updated"><strong>Última actualización:</strong> 29 de enero de 2026</p>
+
+        <h2>1. Introducción</h2>
+        <p>Bienvenido a <strong>Inventario Pro</strong>. Esta Política de Privacidad describe cómo recopilamos, usamos, almacenamos y protegemos tu información personal cuando utilizas nuestra aplicación móvil.</p>
+        <p>Al usar Inventario Pro, aceptas las prácticas descritas en esta política.</p>
+
+        <h2>2. Información que Recopilamos</h2>
+        
+        <h3>2.1 Información que Proporcionas Directamente</h3>
+        <p>Cuando te registras y usas Inventario Pro, recopilamos:</p>
+        
+        <ul>
+            <li><strong>Datos de cuenta:</strong>
+                <ul>
+                    <li>Correo electrónico</li>
+                    <li>Nombre completo</li>
+                    <li>Contraseña (encriptada)</li>
+                </ul>
+            </li>
+            <li><strong>Datos del negocio:</strong>
+                <ul>
+                    <li>Nombre del negocio</li>
+                    <li>Código de negocio (generado automáticamente)</li>
+                    <li>Configuraciones personalizadas (moneda, token API DNI)</li>
+                </ul>
+            </li>
+            <li><strong>Datos de productos:</strong>
+                <ul>
+                    <li>Nombres, precios, stock, categorías</li>
+                    <li>Fotos de productos (almacenadas en Firebase Storage)</li>
+                    <li>Códigos de barras</li>
+                </ul>
+            </li>
+            <li><strong>Datos de ventas:</strong>
+                <ul>
+                    <li>Información de transacciones</li>
+                    <li>Datos de clientes (nombre, DNI - opcional)</li>
+                    <li>Historial de ventas</li>
+                </ul>
+            </li>
+        </ul>
+
+        <h3>2.2 Información Recopilada Automáticamente</h3>
+        <ul>
+            <li><strong>Datos de uso:</strong> Interacciones con la app (Firebase Analytics)</li>
+            <li><strong>Información del dispositivo:</strong> Modelo, sistema operativo, versión de la app</li>
+            <li><strong>Datos de rendimiento:</strong> Reportes de errores (Firebase Crashlytics)</li>
+        </ul>
+
+        <h2>3. Cómo Usamos tu Información</h2>
+        <p>Utilizamos la información recopilada para:</p>
+        <ul>
+            <li>✅ Proporcionar y mantener el servicio</li>
+            <li>✅ Autenticar tu identidad y gestionar tu cuenta</li>
+            <li>✅ Almacenar y sincronizar tus datos de negocio</li>
+            <li>✅ Mejorar la funcionalidad y experiencia de usuario</li>
+            <li>✅ Enviar notificaciones importantes sobre el servicio</li>
+            <li>✅ Detectar y prevenir fraudes o usos indebidos</li>
+            <li>✅ Cumplir con obligaciones legales</li>
+        </ul>
+        
+        <div class="highlight">
+            <strong>⚠️ IMPORTANTE:</strong> NO vendemos ni compartimos tu información personal con terceros para fines publicitarios.
+        </div>
+
+        <h2>4. Almacenamiento y Seguridad de Datos</h2>
+        
+        <h3>4.1 Dónde se Almacenan tus Datos</h3>
+        <p>Tus datos se almacenan de forma segura en:</p>
+        <ul>
+            <li><strong>Firebase Authentication</strong> (Google Cloud Platform)</li>
+            <li><strong>Cloud Firestore</strong> (base de datos en la nube)</li>
+            <li><strong>Firebase Storage</strong> (fotos de productos)</li>
+        </ul>
+        <p><strong>Ubicación de servidores:</strong> Estados Unidos (Google Cloud)</p>
+
+        <h3>4.2 Medidas de Seguridad</h3>
+        <ul>
+            <li>🔒 Encriptación de datos en tránsito (HTTPS/TLS)</li>
+            <li>🔒 Encriptación de contraseñas (hash seguro)</li>
+            <li>🔒 Autenticación de dos factores disponible</li>
+            <li>🔒 Reglas de seguridad de Firebase para proteger accesos no autorizados</li>
+            <li>🔒 Respaldos automáticos</li>
+        </ul>
+
+        <h2>5. Compartir Información con Terceros</h2>
+        
+        <h3>5.1 Servicios de Terceros que Usamos</h3>
+        <ul>
+            <li><strong>Firebase (Google):</strong> Autenticación, base de datos, almacenamiento, analytics</li>
+            <li><strong>ApisPeru:</strong> Consulta de DNI (solo si configuras tu propio token)</li>
+        </ul>
+
+        <h3>5.2 Cuándo Compartimos Datos</h3>
+        <p>Solo compartimos información en estos casos:</p>
+        <ul>
+            <li>Con tu consentimiento explícito</li>
+            <li>Para cumplir con leyes o procesos legales</li>
+            <li>Para proteger nuestros derechos, seguridad o propiedad</li>
+            <li>En caso de fusión, adquisición o venta de activos (con previo aviso)</li>
+        </ul>
+
+        <h2>6. Retención de Datos</h2>
+        <ul>
+            <li>Mantenemos tus datos mientras tu cuenta esté activa</li>
+            <li>Si eliminas tu cuenta, tus datos se eliminarán permanentemente en un plazo de <strong>30 días</strong></li>
+            <li>Podemos retener ciertos datos por obligaciones legales o fiscales</li>
+        </ul>
+
+        <h2>7. Tus Derechos</h2>
+        <p>Tienes derecho a:</p>
+        <ul>
+            <li>✅ <strong>Acceder</strong> a tus datos personales</li>
+            <li>✅ <strong>Corregir</strong> información inexacta</li>
+            <li>✅ <strong>Eliminar</strong> tu cuenta y datos asociados</li>
+            <li>✅ <strong>Exportar</strong> tus datos (portabilidad)</li>
+            <li>✅ <strong>Revocar</strong> permisos otorgados a la app</li>
+        </ul>
+        
+        <div class="contact-box">
+            <strong>Para ejercer estos derechos, contáctanos en:</strong> soporte.inventariopro@gmail.com
+        </div>
+
+        <h2>8. Privacidad de Menores</h2>
+        <p>Inventario Pro <strong>no está dirigida a menores de 18 años</strong>. No recopilamos intencionalmente información de menores. Si descubrimos que hemos recopilado datos de un menor, los eliminaremos de inmediato.</p>
+
+        <h2>9. Uso de Permisos de la App</h2>
+        <p>Inventario Pro solicita los siguientes permisos:</p>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Permiso</th>
+                    <th>Uso</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Cámara</strong></td>
+                    <td>Escanear códigos de barras y tomar fotos de productos</td>
+                </tr>
+                <tr>
+                    <td><strong>Almacenamiento</strong></td>
+                    <td>Guardar fotos de productos localmente</td>
+                </tr>
+                <tr>
+                    <td><strong>Internet</strong></td>
+                    <td>Sincronizar datos con la nube</td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <p><strong>Puedes revocar estos permisos en cualquier momento desde la configuración de tu dispositivo.</strong></p>
+
+        <h2>10. Cookies y Tecnologías de Seguimiento</h2>
+        <p>Inventario Pro <strong>no utiliza cookies</strong> en la app móvil. Sin embargo, Firebase Analytics puede recopilar datos anónimos de uso para mejorar el servicio.</p>
+
+        <h2>11. Cambios a esta Política</h2>
+        <p>Podemos actualizar esta Política de Privacidad ocasionalmente. Te notificaremos sobre cambios importantes mediante:</p>
+        <ul>
+            <li>Notificación dentro de la app</li>
+            <li>Correo electrónico a tu cuenta registrada</li>
+        </ul>
+
+        <h2>12. Contacto</h2>
+        <div class="contact-box">
+            <p><strong>Email:</strong> soporte.inventariopro@gmail.com</p>
+            <p><strong>Desarrollador:</strong> Inventario Pro Team</p>
+            <p><strong>Ubicación:</strong> Perú</p>
+        </div>
+
+        <h2>13. Legislación Aplicable</h2>
+        <p>Esta Política de Privacidad se rige por las leyes de <strong>Perú</strong> y la <strong>Ley de Protección de Datos Personales (Ley N° 29733)</strong>.</p>
+        <p>Para usuarios en la Unión Europea, cumplimos con el <strong>GDPR (Reglamento General de Protección de Datos)</strong>.</p>
+
+        <div class="footer">
+            <p><strong>Gracias por confiar en Inventario Pro para gestionar tu negocio.</strong></p>
+            <p style="margin-top: 15px;">Esta política fue generada el 29 de enero de 2026 y es válida para la versión 1.0.0 de Inventario Pro.</p>
+        </div>
+    </div>
+</body>
+</html>
